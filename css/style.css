@@ -1,9 +1,9 @@
-@font-face{font-family:"Argent Real";src:url(../fonts/licensed/ArgentPixelCF-Regular.woff2);font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Argent Real";src:url(../fonts/licensed/ArgentPixelCF-Italic.woff2);font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:"Marseillaise Real";src:url(../fonts/licensed/LaMarseillaise.woff2);font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Optima Real";src:url(../fonts/licensed/Optima-Regular.woff2);font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Optima Real";src:url(../fonts/licensed/Optima-Italic.woff2);font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:"Optima Real";src:url(../fonts/licensed/Optima-Bold.woff2);font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Argent Real";src:url(../fonts/ArgentPixelCF-Regular.otf);font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Argent Real";src:url(../fonts/ArgentPixelCF-Italic.otf);font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Marseillaise Real";src:url("../fonts/1792 La Marseillaise W01 Rg.ttf");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Optima Real";src:url(../fonts/OPTIMA.TTF);font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Optima Real";src:url(../fonts/Optima_Italic.ttf);font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Optima Real";src:url(../fonts/OPTIMA_B.TTF);font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:"Hogarth Pixel";src:url(../fonts/pixel.ttf);font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Hogarth Pixel";src:url(../fonts/pixel-italic.ttf);font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Ysabeau";src:url(../fonts/ysabeau-latin-400-normal.woff2);font-weight:400;font-style:normal;font-display:swap}
@@ -75,7 +75,13 @@ header{height:auto;flex-direction:column;align-items:center;padding:16px 8px}nav
 .portrait img{position:absolute;left:calc(155*var(--u));top:calc(40*var(--u));width:calc(128*var(--u))}
 .flip{flex-direction:row-reverse;justify-content:flex-start;gap:calc(55*var(--u))}
 .flip .portrait::before{left:auto;right:0}.flip .portrait img{left:0}
+.name{position:absolute;z-index:1;left:calc(45*var(--u));top:calc(-18*var(--u));white-space:nowrap;font:400 calc(40*var(--u))/1 var(--script);color:var(--ink)}
+.handle{position:absolute;left:0;top:calc(288*var(--u));white-space:nowrap;font:400 calc(28*var(--u))/1 var(--pixel);color:var(--ink)}
+.handle small{display:block;margin-top:calc(5*var(--u));font:700 calc(14*var(--u))/1.2 var(--body)}
+.flip .name{left:calc(36*var(--u))}.flip .handle{left:auto;right:0;text-align:right}
+.who+.who{margin-top:calc(70*var(--u))}
 @media (max-width:700px){
+.name{font-size:30px;top:-14px;left:28px}.handle{top:224px;font-size:20px}.handle small{font-size:12px;margin-top:4px}.flip .name{left:90px}.portrait{margin-bottom:24px}
 .home{display:none}.inner header{position:relative}
 .about{margin:0 8px;padding:16px 8px}.frame{border-width:22px;padding:20px 0 30px}
 .about h1,.about h2{font-size:28px}.intro{margin-top:24px}.about hr{margin-top:36px;margin-bottom:30px}
