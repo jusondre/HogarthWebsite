@@ -1,7 +1,0 @@
-Add your web-licensed .woff2 files with these names; the site picks them up by itself:
-ArgentPixelCF-Regular.woff2
-ArgentPixelCF-Italic.woff2
-LaMarseillaise.woff2
-Optima-Regular.woff2
-Optima-Italic.woff2
-Optima-Bold.woff2
