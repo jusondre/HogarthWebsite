@@ -87,3 +87,14 @@ header{height:auto;flex-direction:column;align-items:center;padding:16px 8px}nav
 .about h1,.about h2{font-size:28px}.intro{margin-top:24px}.about hr{margin-top:36px;margin-bottom:30px}
 .who,.who.flip{flex-direction:column;align-items:center;gap:16px;margin-top:32px}.who p{width:auto;margin:0}
 .portrait{width:220px;height:250px}.portrait::before{width:140px;height:220px}.portrait img{left:118px;top:30px;width:100px}.flip .portrait img{left:2px}}
+.copy p+p{margin-top:1.27em}.copy+.copy{margin-top:calc(70*var(--u))}
+.about h3{font:400 calc(30*var(--u))/1.2 var(--pixel);color:var(--ink);margin-bottom:calc(36*var(--u))}
+@media (max-width:700px){.about h3{font-size:22px;margin-bottom:16px}.copy+.copy{margin-top:30px}}
+.team{list-style:none;display:grid;grid-template-columns:repeat(3,calc(254*var(--u)));justify-content:center;gap:calc(80*var(--u)) calc(121*var(--u));margin-top:calc(72*var(--u))}
+.team li{display:flex;flex-direction:column;color:var(--ink)}
+.team b{position:relative;z-index:1;text-align:right;white-space:nowrap;font:400 calc(36*var(--u))/.8 var(--script)}
+.team div{aspect-ratio:254/279;background:var(--spice);box-shadow:inset 0 0 calc(10*var(--u)) #0007}
+.team span{margin-top:calc(6*var(--u));font:400 calc(26*var(--u))/1.1 var(--pixel);overflow-wrap:anywhere}
+.team small{font-weight:700;font-size:calc(14*var(--u))}
+@media (max-width:700px){.team{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:32px 16px;margin-top:32px}.team b{font-size:23px}.team span{font-size:17px}.team small{font-size:11px}}
+@media (min-width:701px){.frame>*{max-width:calc(100% - 72*var(--u))}.who p{flex:1;width:auto}}
